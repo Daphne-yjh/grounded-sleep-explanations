@@ -1,0 +1,4 @@
+dataset,provider,source_url,proposed_role,access_status,proposed_test_nights,notes
+SHHS,NSRR,https://sleepdata.org/datasets/shhs,internal held-out evaluation,requires verification,60,Verify training exclusion; one night per person
+CFS,NSRR,https://sleepdata.org/datasets/cfs,external evaluation,requires verification,60,Non-commercial use; family-aware splitting and inference
+SYNTHETIC,project-authored,not applicable,pipeline demonstration,included,0,Fictional epochs only; no clinical inference
