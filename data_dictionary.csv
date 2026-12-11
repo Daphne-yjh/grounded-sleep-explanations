@@ -1,0 +1,18 @@
+field,type,unit_or_values,definition,release_classification
+record_key,string,none,Pseudonymous recording key,restricted
+cohort,enum,SHHS CFS SYNTHETIC,Source cohort,restricted for participant rows
+family_key,string,none,CFS cluster key if authorized,restricted
+split,enum,pilot test,Frozen evaluation split,restricted for participant rows
+epoch_index,integer,30-second epochs,Index within eligible interval,restricted except synthetic
+start_seconds,integer,seconds,Offset within recording not calendar time,restricted except synthetic
+observed,boolean,0 or 1,Retained usable epoch after mask,restricted except synthetic
+predicted_stage,enum,W N1 N2 N3 REM,Visible prediction; blank if unobserved,restricted except synthetic
+reference_stage,enum,W N1 N2 N3 REM,Expert score excluded from generator input,restricted
+coverage_fraction,float,0 to 1,Observed usable epochs divided by eligible interval epochs,restricted except synthetic
+stability_pp,float or null,percentage points,Maximum change after dropping a nonempty five-minute block,restricted except synthetic
+condition,enum,basic coverage stability both,Explanation condition,restricted for participant rows
+report_text,string,none,Generated explanation,restricted if participant derived
+unsupported_claims,integer,claims,Claims unsupported by supplied evidence,restricted for participant rows
+checkable_claims,integer,claims,Adjudicated checkable claim denominator,restricted for participant rows
+eligible_facts,integer,facts,Common denominator across conditions,restricted for participant rows
+correct_facts,integer,facts,Eligible facts correctly communicated,restricted for participant rows
