@@ -1,0 +1,51 @@
+{
+  "status": "proposal; no clinical experiments completed",
+  "updated": "2026-12-10",
+  "pilot_nights": 20,
+  "target_test_nights": 120,
+  "target_per_cohort": {
+    "SHHS": 60,
+    "CFS": 60
+  },
+  "epoch_seconds": 30,
+  "sample_hz": 64,
+  "stability_clock_block_seconds": 300,
+  "missing_fractions": [
+    0.25,
+    0.5
+  ],
+  "gap_patterns": [
+    "scattered",
+    "contiguous"
+  ],
+  "mask_seeds": [
+    17,
+    29,
+    43
+  ],
+  "views_per_night": 13,
+  "conditions": [
+    "basic",
+    "coverage",
+    "stability",
+    "both"
+  ],
+  "target_words": [
+    60,
+    90
+  ],
+  "planned_reports": 6240,
+  "manual_audit_reports": 120,
+  "bootstrap_replicates": 2000,
+  "primary_comparison": "both minus basic; person-averaged masked views",
+  "pending_before_test": [
+    "data and compute permission",
+    "checkpoint split verification",
+    "family handling",
+    "minimum duration and channel eligibility",
+    "summarizer checkpoint and prompt",
+    "useful-fact-loss margin",
+    "pilot precision and sample justification",
+    "numeric tolerances and scoring validity"
+  ]
+}
